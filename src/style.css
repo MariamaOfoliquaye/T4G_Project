@@ -65,15 +65,37 @@ nav ul li a{
     font-size:40px;
     color:#7A1F1F;
 }
-.logo{
-    width: 150px;
-    height: 150px;
-    display: flex;
-    gap: 12px;
-    transition: background 0.9s, color 0.9s;
-    
-    
-} 
+
+header .logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    width:max-content;
+    color:white;
+    text-decoration:none;
+}
+
+header .logo img{
+    width:120px;
+    height:auto;
+    display:block;
+    object-fit:contain;
+    transition:transform 0.3s ease;
+}
+
+header .logo h2{
+    margin:0;
+    font-size:1.2rem;
+    color:white;
+}
+
+header .logo:hover{
+    opacity:0.9;
+}
+
+header .logo:hover img{
+    transform:scale(1.05);
+}
 
 footer{
     background:black;
